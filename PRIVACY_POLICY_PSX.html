@@ -149,7 +149,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy for Pakistan Stock Advisor</h1>
-        <p class="last-updated"><strong>Last Updated:</strong> September 29, 2026 &nbsp;|&nbsp; <strong>Effective Date:</strong> July 9, 2026</p>
+        <p class="last-updated"><strong>Last Updated:</strong> December 25, 2026 &nbsp;|&nbsp; <strong>Effective Date:</strong> July 9, 2026</p>
 
         <h2>Introduction</h2>
         <p>Digital Tools Hub ("we", "us", or "our") operates the <strong>Pakistan Stock Advisor</strong> mobile application (the "App"). This Privacy Policy explains what information we collect, how we use it, and what choices you have when using the App. We are committed to being transparent about our data practices while delivering powerful stock analysis tools for the Pakistan Stock Exchange (PSX).</p>
@@ -200,7 +200,7 @@
         <p>We use the information we collect to:</p>
         <ul>
             <li>Provide core App functionality (stock screening, charts, portfolios, alerts)</li>
-            <li>Authenticate users and enable cloud sync of watchlists, portfolios, transactions, alerts, investor risk profiles, and preferences</li>
+            <li>Authenticate users and enable cloud sync of watchlists, portfolios, transactions, alerts, investor risk profiles, learning progress, saved stock screens, and preferences</li>
             <li>Process and restore premium subscriptions</li>
             <li>Show advertisements to free-tier users</li>
             <li>Analyze anonymous usage trends to improve the App</li>
@@ -216,12 +216,17 @@
             <li>Price alerts and watchlist settings</li>
             <li>Investor suitability questionnaire answers and draft responses</li>
             <li>Theme preferences and chart settings</li>
+            <li>Learning progress, saved stock screens, rebalance targets, dismissed insights, and your notification choices</li>
+            <li>A history of the notifications the App has raised, including stock symbols and prices, which stays on your device</li>
+            <li>A history of when your holdings joined or left the KMI All Share and KMI-30 indexes, recorded from market data the App loads</li>
             <li>Cached market data for offline access</li>
         </ul>
+        <p>Month in Review reports you share as a PDF or as text are created on your device and go only to the app or person you choose.</p>
         <p>Local data can be cleared by uninstalling the App or clearing the App's storage from your device settings.</p>
 
         <h2>Cloud Data & Sync</h2>
-        <p>If you sign in, your custom watchlists/indexes, portfolios and their transactions, price alerts, completed investor risk profiles (including answer maps, capacity/tolerance scores, effective suitability scores, and timestamps), preferences, and limited account metadata are stored in <strong>Firebase Firestore</strong> to enable cross-device synchronization. Portfolio transaction records can include stock symbols, quantities, prices, dates, and optional notes. Alert records can include stock symbols, target values, and condition types. This cloud data is associated with your authenticated Firebase account.</p>
+        <p>If you sign in, your custom watchlists/indexes, portfolios and their transactions, price alerts, completed investor risk profiles (including answer maps, capacity/tolerance scores, effective suitability scores, and timestamps), preferences, and limited account metadata are stored in <strong>Firebase Firestore</strong> to enable cross-device synchronization. Portfolio transaction records can include stock symbols, quantities, prices, dates, and optional notes. Alert records can include stock symbols, target values, and condition types. Portfolio records can also include bonus shares and stock splits you record (stock symbol, ex-date, and number of shares or split ratio). This cloud data is associated with your authenticated Firebase account.</p>
+        <p>When you're signed in, the App also syncs your <strong>learning progress</strong> (which lessons you've finished and when) and your <strong>saved stock screens</strong> (each screen's name, conditions, and filters, and when it was last changed or deleted) so they appear on your other devices. What a screen last matched and your notification choices stay on your device.</p>
         <p>If you choose to use the PSX Learning Challenge, we store server-accepted challenge entries, learning statistics, XP ledger, result-review status, and an optional anonymous weekly-league alias. Weekly-league participation is opt-in. Public league entries contain only the alias and limited score projection, never your email, UID, holdings, individual answers, confidence, or reason selections.</p>
 
         <h2>Third-Party Services</h2>
@@ -229,15 +234,17 @@
         <div class="highlight">
             <ul>
                 <li><strong>Firebase Authentication</strong> — User sign-in (email/Google) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-                <li><strong>Firebase Firestore</strong> — Cloud sync of watchlists, portfolios, transactions, alerts, and preferences — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                <li><strong>Firebase Firestore</strong> — Cloud sync of watchlists, portfolios, transactions, alerts, learning progress, saved screens, and preferences — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
                 <li><strong>Firebase Analytics</strong> — Anonymous usage analytics — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
                 <li><strong>Google Mobile Ads (AdMob)</strong> — Displaying ads to free users — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
                 <li><strong>Google Sign-In</strong> — Social authentication — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
                 <li><strong>RevenueCat</strong> — Subscription management & purchases — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a></li>
                 <li><strong>PSX Market Data Sources</strong> — Public stock prices and financial data</li>
+                <li><strong>YouTube</strong> — Video lessons, opened only when you tap "Watch the 1-minute lesson" or a video under Learn — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
             </ul>
         </div>
         <p>These providers may collect information according to their own privacy policies. We encourage you to review them.</p>
+        <p>Video lessons open in the YouTube app or your browser, outside Pakistan Stock Advisor, so YouTube's own terms and Google's privacy policy apply there. The App sends nothing to YouTube itself; with your analytics consent, it records only which lesson was opened and from which screen.</p>
 
         <h2>Advertising</h2>
         <ul>
@@ -251,12 +258,16 @@
 
         <h2>Push Notifications</h2>
         <p>If you enable price alerts or opt into Learning Challenge reminders/results, the App will request permission to send <strong>push notifications</strong>. Challenge notification timing is based on configured market sessions. A push token, device platform, locale/timezone, and notification preferences may be stored with your signed-in account to deliver opted-in notifications. You can disable notifications in device settings or in the App.</p>
+        <p>You can also turn on notifications for new matches in a saved stock screen, or for a holding leaving the KMI Shariah indexes. These are checked on your device when the App loads market data and shown as local notifications, so no push token is involved. With your analytics consent, the App records only that one was shown and how many stocks it mentioned, never which stocks.</p>
+        <p>While a price alert is waiting, or if you turn on the market close summary, the App also checks prices from time to time <strong>while it is closed</strong>. Your phone decides when these checks run. A check loads prices for the whole market, and for an alert based on a company's book value it may also request that company's figures by its symbol. These requests don't include your name, account, holdings, or alert values. The comparison with your alerts and portfolio happens on your device. You can turn background checks off in Settings → Notifications.</p>
+        <p>The market close summary is off until you turn it on. It shows only percentages, because notifications can appear on a locked screen. Price alert notifications show the stock and its price.</p>
+        <p>With your analytics consent, the App records that an alert check ran, how many alerts were waiting, and how many were reached, never which stocks or prices.</p>
 
         <h2>Permissions</h2>
         <p>The App may request the following permissions:</p>
         <ul>
             <li><strong>Internet Access</strong> — to fetch PSX market data and enable cloud features</li>
-            <li><strong>Notifications</strong> — to deliver price alerts</li>
+            <li><strong>Notifications</strong> — to deliver price alerts, the market close summary, and the screen and Shariah index notifications you turn on</li>
             <li><strong>Advertising ID</strong> — to support personalized advertising for free users</li>
             <li><strong>Storage / File Access</strong> — only when you choose to import or export portfolio CSV files</li>
         </ul>
@@ -288,6 +299,7 @@
             <li>All cloud-synced portfolio holdings, custom watchlists, transaction histories, dividends, and notes.</li>
             <li>All active price alerts and notification tokens.</li>
             <li>Investor suitability questionnaire responses and risk profiling scores.</li>
+            <li>Synced learning progress and saved stock screens.</li>
             <li>PSX Learning Challenge entries, learning statistics, XP, and public league alias.</li>
         </ul>
 

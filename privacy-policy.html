@@ -176,7 +176,7 @@
 
 <body>
     <h1>Privacy Policy for TradeWave</h1>
-    <p class="last-updated">Last Updated: September 29, 2026</p>
+    <p class="last-updated">Last Updated: December 25, 2026</p>
 
     <div class="highlight-box">
         <p><strong>Educational Simulator Notice:</strong> TradeWave is a risk-free cryptocurrency paper-trading and
@@ -209,6 +209,8 @@
             trade logs, and performance statistics. For signed-in users, this data is synchronized to Firebase Cloud
             Firestore so you can access your practice portfolio across devices. For guest users, this data remains
             stored exclusively on your local device.</li>
+        <li><strong>Learning progress and journal:</strong> lesson progress, review-question history, a log of which learning tools you used (for example that you opened an explainer or finished a replay), and your practice trading journal (theses, "what would prove me wrong", emotion tags and a small snapshot of chart prices). Stored on your device and, when you are signed in, synchronized to Firebase Cloud Firestore so it follows your account. Deleting your account deletes it.</li>
+        <li><strong>Historical replays, drills and PDF reports:</strong> historical and daily prices are downloaded from the Market Data Providers below, which receive only which coins and dates are requested. PDF reports are created on your device and leave it only if you share them yourself.</li>
     </ul>
 
     <h3>C. Financial Information & Purchases</h3>
@@ -219,22 +221,40 @@
             subscription status, and purchase history tokens to unlock Pro features.</li>
     </ul>
 
+    <h3>Tracked portfolios (real holdings)</h3>
+    <ul>
+        <li>If you record your real crypto holdings under Portfolio &rarr; "Track your real holdings", the transactions you type in or import from an exchange file are stored <strong>on your device</strong>. They are not included in analytics or session recordings, and they are not sent to the AI coach unless you turn on the separate "Share real holdings with coach" setting (see section E). TradeWave never connects to your exchange account, never asks for exchange keys, and cannot move funds. Daily prices for the coins you hold are requested from the Market Data Providers below, which receive only which coins are requested.</li>
+        <li><strong>Optional cloud backup:</strong> if you are signed in and turn on "Back up to my account", your tracked portfolios (names, transactions, notes and settings, but not wallet addresses) are stored in your account in Google Firebase Firestore so you can restore them on another phone. Only you can read them. Turn backup off at any time and choose to delete the cloud copies; deleting your account deletes them too.</li>
+        <li><strong>Watch-only wallet addresses:</strong> if you add a public Bitcoin, Ethereum or Solana address, the app sends that address to public blockchain services (mempool.space and Blockstream for Bitcoin, PublicNode and dRPC for Ethereum, PublicNode and Solana for Solana) to read its balance. They receive the address and your IP address, nothing else. Public addresses are visible to anyone on the blockchain; TradeWave stores yours only on your device and never asks for private keys or seed phrases.</li>
+        <li>"Erase all data" in Profile deletes tracked portfolios and wallet addresses from your device.</li>
+    </ul>
+
+    <h3>Alerts and notifications</h3>
+    <ul>
+        <li>Alerts you create are stored on your device. If you turn on "Notify me when TradeWave is closed", Android runs a short background check about every 15 minutes (or less often, as your phone decides) that downloads current prices from the Market Data Providers and shows a notification on your device. Notifications are created on the device; TradeWave runs no push server and no notification token leaves your phone. You can turn this off on the Alerts screen or in your phone's settings.</li>
+        <li>The same background check also looks at your open practice orders and tells you when one reached its price. You can switch this off in Settings. Practice reminders are off unless you turn them on, and are scheduled on your phone.</li>
+        <li>The in-app inbox, your settings and your recent searches are stored only on your device. Searches run on the device and are not sent to us, and they are left out of analytics and session recordings. "Erase data on this device" deletes them.</li>
+        <li>Trade history exports (CSV) are created on your device and leave it only if you share them yourself.</li>
+        <li>TradeWave uses the vibration and audio-settings permissions for touch feedback and short interface sounds. It has no access to your microphone.</li>
+    </ul>
+
     <h3>D. Device Identifiers & Analytics (Consented)</h3>
     <ul>
         <li><strong>Firebase Analytics (optional):</strong> Only if you choose "Allow usage analytics" (you can change this any time in Profile &amp; settings), we collect app interaction events (such as screens viewed, buttons tapped, sign-in methods) and mobile instance
-            identifiers to analyze performance and improve the app. Personal identifiers and trading amounts are never sent to analytics events. Google Signals, advertising-ID collection and ad personalization are turned off. The app works fully if you decline.</li>
+            identifiers to analyze performance and improve the app. Personal identifiers and trading amounts are never sent to analytics events. Google Signals, ad personalization and the collection of your advertising ID by Google Analytics are turned off. The app works fully if you decline.</li>
         <li><strong>Firebase Crashlytics (optional):</strong> With the same choice, crash reports (stack trace, device model, OS version, app version and a Firebase installation ID) are sent to Google so we can fix crashes. They never include your name, email or trading data.</li>
-        <li><strong>PostHog session recordings (optional):</strong> With the same choice, PostHog (US cloud) receives anonymous recordings of how screens are used: screen names, layout and taps, plus device model, OS and app version. All text, text fields and images are blanked out on your device before upload, so recordings never show your name, email, balances, trade amounts or coach questions. Recordings are not linked to your account.</li>
+        <li><strong>PostHog session recordings (optional):</strong> With the same choice, PostHog (US cloud) receives anonymous recordings of how screens are used: screen names, what is shown on screen (including your name, balances, trades and coach conversations) and taps, plus device model, OS and app version. Email addresses, passwords, your Gemini API key and everything on the Real holdings (tracked portfolio) screens are blanked out on your device before upload, so recordings never show them. Recordings are not linked to your account.</li>
         <li><strong>Advertising Identifiers (Google Mobile Ads / AdMob):</strong> Free-tier users are served
-            advertisements. TradeWave does not request the Google Advertising ID permission (<code>AD_ID</code>) and only requests non-personalized ads. The Google Mobile Ads SDK still processes the device IP address (from which an approximate location can be inferred), the app set ID, ad interactions and diagnostics to deliver, measure and prevent fraud in ad delivery. TradeWave Pro subscribers enjoy an ad-free experience.
+            advertisements. The app includes the Android advertising ID permission (<code>AD_ID</code>), so the Google Mobile Ads SDK can read your device's advertising ID. TradeWave only requests non-personalized ads, which are not chosen from your past activity or interests; the advertising ID can still be used to limit how often you see an ad, to measure ads and to prevent fraud. The SDK also processes the device IP address (from which an approximate location can be inferred), the app set ID, ad interactions and diagnostics for the same purposes. TradeWave itself does not read or store your advertising ID. Where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland), Google's consent form asks for your choice before any ad is requested, and you can change it at any time under Settings &rarr; Ad privacy choices. Your choice is stored on your device and shared with Google and its ad partners so they can respect it. If the form can't be loaded, no ads are requested. You can reset or delete the advertising ID at any time in Android Settings (usually under Privacy &rarr; Ads, or Google &rarr; Ads). TradeWave Pro subscribers enjoy an ad-free experience.
         </li>
     </ul>
 
     <h3>E. AI Chat & RAG Queries (Coach Wavey)</h3>
     <ul>
-        <li>When using the Coach Wavey AI assistant with a user-supplied Google Gemini API key, your questions and, unless you turn it off in Profile &amp; settings, a summary of your paper portfolio (cash, positions and recent trades; no name or email) are transmitted to Google's Generative AI API to produce educational responses. The API key is stored securely
+        <li>When using the Coach Wavey AI assistant with a user-supplied Google Gemini API key, your questions and, unless you turn off "Share practice portfolio with coach" in Profile &amp; settings, a summary of your practice data are transmitted to Google's Generative AI API to produce educational responses. That summary is computed on your device: cash, positions and recent trades, risk figures, the app's insights, your practice journal entries and post-mortems, and learning progress. It never includes your name or email. The API key is stored securely
             in your device's hardware keychain using <code>expo-secure-store</code> and is sent only to Google with each request, never to our servers. Offline responses in the Playbook are processed entirely on-device without network transmission.
         </li>
+        <li><strong>Real holdings and the coach:</strong> only if you turn on "Share real holdings with coach" (off by default, separate from the practice setting, and confirmed in a dialog), each question also includes the approximate total value of your active real-holdings portfolio (rounded to $10) and the share of each coin. Wallet addresses, transactions and quantities are never sent. You can turn it off at any time in Profile &amp; settings or the portfolio's settings, and it stops immediately.</li>
     </ul>
 
     <h2>3. Third-Party SDKs and Service Providers</h2>
@@ -256,12 +276,12 @@
             <tr>
                 <td><strong>PostHog</strong></td>
                 <td>Consented, anonymous session recordings to find usability problems.</td>
-                <td>Screen names, masked screen layout and taps, device model, OS and app version (only with analytics consent).</td>
+                <td>Screen names, screen contents (email and password masked) and taps, device model, OS and app version (only with analytics consent).</td>
             </tr>
             <tr>
                 <td><strong>Google Mobile Ads</strong> (AdMob)</td>
                 <td>Serving rewarded and interstitial ads to support the free version.</td>
-                <td>App set ID, IP-derived approximate location, ad interaction metrics, diagnostics (non-personalized ads only).
+                <td>Advertising ID, app set ID, IP-derived approximate location, ad interaction metrics, diagnostics (non-personalized ads only).
                 </td>
             </tr>
             <tr>
@@ -275,9 +295,9 @@
                 <td>User chat prompts sent directly from device via user's API key.</td>
             </tr>
             <tr>
-                <td><strong>Market Data Providers</strong> </td>
-                <td>Fetching real-time cryptocurrency market prices and rendering candlestick charts.</td>
-                <td>Standard HTTP request metadata (IP address). No personal data is sent.</td>
+                <td><strong>Market Data Providers</strong> (Binance and its public market-data mirror data-api.binance.vision, Coinbase, CoinGecko, OKX and Deribit for derivatives context, TradingView)</td>
+                <td>Fetching live and historical cryptocurrency prices, order books, global market statistics and the Fear &amp; Greed index, and rendering candlestick charts. Coinbase is used where Binance is unavailable.</td>
+                <td>Standard HTTP request metadata (IP address) and which coins are requested. No personal data, balances or trades are sent. Insights, the trade plan and habit detection are computed on your device.</td>
             </tr>
         </tbody>
     </table>
